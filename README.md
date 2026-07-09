@@ -1,16 +1,82 @@
-# Pygame-Car-Racer
-Make a racing game in Python using pygame!
+# 🚗 Pygame Car Racer
 
+A 2D car racing game developed using **Python** and **Pygame**. The game features player-controlled racing, AI opponent cars, collision detection, and multiple tutorial levels demonstrating game development concepts.
 
-# 💻 Launch Your Software Development Career Today!  
+## 🎮 Features
 
-🎓 **No degree? No problem!** My program equips you with everything you need to break into tech and land an entry-level software development role.  
+- 🚗 Player-controlled car
+- 🤖 AI opponent car
+- 🛣️ Racing track
+- 💥 Collision detection
+- 🏁 Level progression
+- 🎯 Smooth keyboard controls
+- 📚 Four tutorial stages
 
-🚀 **Why Join?**  
-- 💼 **$70k+ starting salary potential**  
-- 🕐 **Self-paced:** Complete on your own time  
-- 🤑 **Affordable:** Low risk compared to expensive bootcamps or degrees
-- 🎯 **45,000+ job openings** in the market  
+## 🛠️ Technologies Used
 
-👉 **[Start your journey today!](https://techwithtim.net/dev)**  
-No experience needed—just your determination. Future-proof your career and unlock six-figure potential like many of our students have!  
+- Python 3.x
+- Pygame
+
+## 📂 Project Structure
+
+```
+Pygame-Car-Racer/
+│── tutorial1-code/
+│── tutorial2-code/
+│── tutorial3-code/
+│── tutorial4-code/
+│── README.md
+```
+
+## ▶️ Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/chineliya6915/Pygame-Car-Racer.git
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd Pygame-Car-Racer
+```
+
+3. Install Pygame:
+
+```bash
+pip install pygame
+```
+
+4. Run the final version:
+
+```bash
+cd tutorial4-code
+python main.py
+```
+
+## 🎯 Controls
+
+- ⬆️ Up Arrow – Accelerate
+- ⬇️ Down Arrow – Reverse
+- ⬅️ Left Arrow – Turn Left
+- ➡️ Right Arrow – Turn Right
+
+## 📸 Gameplay
+
+A simple and interactive 2D racing game where players compete against an AI-controlled car while avoiding collisions and completing the race.
+
+## 🚀 Future Enhancements
+
+- Multiple racing tracks
+- Difficulty levels
+- Lap counter
+- Scoreboard
+- Sound effects and background music
+- Multiplayer mode
+
+## 👨‍💻 Author
+
+**Varsha Chineliya**
+
+GitHub: https://github.com/chineliya6915
