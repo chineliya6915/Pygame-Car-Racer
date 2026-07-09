@@ -1,23 +1,23 @@
-# 🚗 Pygame Car Racer
+# Pygame Car Racer
 
 A 2D car racing game developed using **Python** and **Pygame**. The game features player-controlled racing, AI opponent cars, collision detection, and multiple tutorial levels demonstrating game development concepts.
 
-## 🎮 Features
+## Features
 
-- 🚗 Player-controlled car
-- 🤖 AI opponent car
-- 🛣️ Racing track
-- 💥 Collision detection
-- 🏁 Level progression
-- 🎯 Smooth keyboard controls
-- 📚 Four tutorial stages
+- Player-controlled car
+- AI opponent car
+- Racing track
+- Collision detection
+- Level progression
+- Smooth keyboard controls
+- Four tutorial stages
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python 3.x
 - Pygame
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 Pygame-Car-Racer/
@@ -28,7 +28,7 @@ Pygame-Car-Racer/
 │── README.md
 ```
 
-## ▶️ Installation
+## Installation
 
 1. Clone the repository:
 
@@ -62,11 +62,11 @@ python main.py
 - ⬅️ Left Arrow – Turn Left
 - ➡️ Right Arrow – Turn Right
 
-## 📸 Gameplay
+## Gameplay
 
 A simple and interactive 2D racing game where players compete against an AI-controlled car while avoiding collisions and completing the race.
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 - Multiple racing tracks
 - Difficulty levels
@@ -75,7 +75,7 @@ A simple and interactive 2D racing game where players compete against an AI-cont
 - Sound effects and background music
 - Multiplayer mode
 
-## 👨‍💻 Author
+## Author
 
 **Varsha Chineliya**
 
