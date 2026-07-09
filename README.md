@@ -55,7 +55,7 @@ cd tutorial4-code
 python main.py
 ```
 
-## 🎯 Controls
+## Controls
 
 - ⬆️ Up Arrow – Accelerate
 - ⬇️ Down Arrow – Reverse
